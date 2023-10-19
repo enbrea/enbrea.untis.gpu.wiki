@@ -7,32 +7,36 @@ Untis is able to export its data as [DIF files](https://platform.untis.at/HTML/W
 2. You can use the command line to automate this task. 
 
     The syntax for exporting a single DIF file is:
-
-    `Untis <Name of your gpn file> /exp<xxx>[=<Name of output file>]`
-    
+    ```
+    Untis <Name of your gpn file> /exp<xxx>[=<Name of output file>]
+    ```
+   
     The syntax for exporting *all* available DIF files is: 
-
-    `Untis <Name of your gpn file> /exp*[=<Name of output folder>]`
+    ```
+    Untis <Name of your gpn file> /exp*[=<Name of output folder>]
+    ```
 
     Examples:
+    ```
+    "c:\Program Files\Untis\2020\Untis" c:\data\sample.gpn /exp001=c:\data\GPU001.txt
+    "c:\Program Files\Untis\2020\Untis" c:\data\sample.gpn /exp*=c:\data
+    ```
 
-    + `"c:\Program Files\Untis\2020\Untis" c:\data\sample.gpn /exp001=c:\data\GPU001.txt`
-    + `"c:\Program Files\Untis\2020\Untis" c:\data\sample.gpn /exp*=c:\data`
-
-3. For Untis MultiUser the syntax is different. 
-
-    The syntax for exporting a single DIF file is:
-
-    `Untis DB~<School Id>~<School Year Code>~<Version> /exp<xxx>[=<Name of output file>] /user=<Username> /pw=<Password>`
+    For Untis MultiUser the syntax is different. Here the syntax is:
+    ```
+    Untis DB~<School Id>~<School Year Code>~<Version> /exp<xxx>[=<Name of output file>] /user=<Username> /pw=<Password>
+    ```
     
     The syntax for exporting *all* available DIF files is: 
-
-    `Untis DB~<School Id>~<School Year Code>~<Version> /exp*[=<Name of output folder>] /user=<Username> /pw=<Password>`
+    ```
+    Untis DB~<School Id>~<School Year Code>~<Version> /exp*[=<Name of output folder>] /user=<Username> /pw=<Password>
+    ```
 
     Examples:
-
-    + `"c:\Program Files\Untis\2020\Untis" DB~12345~2020-2021~1 /exp001=c:\data\GPU001.txt /user=Administrator /pw=qwertz`
-    + `"c:\Program Files\Untis\2020\Untis" DB~12345~2020-2021~1 /exp*=c:\data /user=Administrator /pw=qwertz`
+    ```
+    "c:\Program Files\Untis\2020\Untis" DB~12345~2020-2021~1 /exp001=c:\data\GPU001.txt /user=Administrator /pw=qwertz
+    "c:\Program Files\Untis\2020\Untis" DB~12345~2020-2021~1 /exp*=c:\data /user=Administrator /pw=qwertz
+    ```
     
 :fire: Please have a look at [PSUntis](https://github.com/enbrea/psuntis), a PowerShell Module which encapsulates the Untis command-line interface.     
     
