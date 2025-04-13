@@ -1,6 +1,6 @@
 ## Creating DIF files
 
-Untis is able to export its data as [DIF files](https://platform.untis.at/HTML/WebHelp/de/untis/hid_export.htm) which are comma-separated text files. Each DIF file covers a certain data aspect of Untis (e.g. `GPU014.txt` exports substitution data). You have two options to create DIF files from Untis:
+Untis is able to export its data as [DIF files](https://www.untis.at/manual/index.html?hid_expdif_cmdline.htm) which are comma-separated text files. Each DIF file covers a certain data aspect of Untis (e.g. `GPU014.txt` exports substitution data). You have two options to create DIF files from Untis:
 
 ### 1. Interactive
 
